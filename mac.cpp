@@ -6,5 +6,6 @@ int main(){
     cin>>n;
     for( int i=1; i<=5;i++){
         cout<<"*****"<<endl;
+        cout<<"ies";
     }
 }
